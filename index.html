@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#14213d">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="assets/icons/icon-192.png">
+<link rel="stylesheet" href="css/style.css"><title>MINA PSALMS</title></head><body>
+<header><a href="#/" class="brand">✝ MINA PSALMS</a><div><button id="fminus" aria-label="تصغير">أ-</button><button id="fplus" aria-label="تكبير">أ+</button><button id="night" aria-label="الوضع الليلي">☾</button></div></header>
+<main>
+<section id="home"><img src="assets/logo.png" class="logo" alt="">
+<h1>سفر المزامير</h1><p class="sub">«سَبِّحُوا الرَّبَّ لأَنَّهُ صَالِحٌ»</p>
+<p class="count">عدد المزامير: <b>150</b></p>
+<div id="banner" class="warn" hidden></div>
+<form id="sform"><input id="q" type="search" placeholder="ابحث برقم المزمور أو كلمة…"><button>بحث</button></form>
+<a id="cont" class="btn gold" href="#/p/1">متابعة القراءة</a>
+<a class="btn" href="#/list">جميع المزامير</a><a class="btn" href="#/favs">المفضلة</a></section>
+<section id="list" hidden><div class="bar"><input id="jump" type="number" min="1" max="150" placeholder="اذهب إلى رقم…"></div><ul id="items"></ul></section>
+<section id="favs" hidden><h2>المفضلة</h2><ul id="fitems"></ul></section>
+<section id="results" hidden><h2 id="rtitle"></h2><ul id="ritems"></ul></section>
+<section id="reader" hidden></section>
+</main>
+<script src="js/storage.js"></script><script src="js/favorites.js"></script><script src="js/search.js"></script><script src="js/reader.js"></script><script src="js/loader.js"></script><script src="js/app.js"></script>
+</body></html>
